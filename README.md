@@ -8,9 +8,9 @@ A fictional Montreal headquarters with Toronto, London and New York offices, sim
 ## Status
 | Stage | What | Status |
 | --- | --- | --- |
-| 0 | Foundation, repository, network design, naming, resource limits | In progress |
-| 1 | Windows Server and Active Directory | Planned |
-| 2 | DNS, DHCP and Group Policy | Planned |
+| 0 | Foundation, repository, network design, naming, resource limits | Built |
+| 1 | [Windows Server and Active Directory](docs/stages/01-active-directory.md) | Built |
+| 2 | [DNS, DHCP and Group Policy](docs/stages/02-dns-dhcp-group-policy.md) | Built, DHCP scope inactive by design |
 | 3 | PowerShell onboarding, offboarding and reporting | Planned |
 | 4 | Linux server administration | Planned |
 | 5 | Entra ID, MFA and Conditional Access design | Planned |
